@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <h1>Haga su reserva</h1>  
+  <form action="procesareserva.php" method="get">
+  <fieldset>
+      <legend>Datos Personales</legend>
+      <p>
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" size="100" autofocus>
+      </p>
+      <p>
+            <label for="apellidos">Apellidos:</label>
+            <input type="text" id="apellidos" name="apellidos" maxlength="100" size="100">
+      </p>
+      <p>
+            <label for="dni">DNI:</label><br>
+            <input type="text" id="dni" name="dni" maxlength="10" size="10"
+            placeholder="DNI con letra">
+      </p>
+  </fieldset>
+  <br>
+  <fieldset>
+      <legend>Datos de su estancia</legend>
+      <p>
+          <label for="individual">Individual</label>
+          <input type="radio" value="I" id="individual" name="Habitación" checked>
+
+          <label for="doble">Doble</label>
+          <input type="radio" value="D" id="doble" name="Habitación">
+
+          <label for="triple">Triple</label>
+          <input type="radio" value="T" id="triple" name="Habitación">
+      </p>
+      <p>
+        <label for="num-per">Número de personas:</label>
+        <select name="num-per" id="3">
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+        </select>
+      </p>
+      <p>
+        <label for="mascotas">Llevo mascotas</label>
+        <input type="checkbox" name="mas" id="mascotas" >
+      </p>
+      <p>
+        <label for="fecha-lleg">Fecha de llegada:</label>
+        <input type="date" name="fecha-lleg" id="fecha-lleg">
+      </p>
+      <p>
+        <label for="hora-lleg">Hora de llegada:</label>
+        <input type="time" name="hora-lleg" id="hora-lleg">
+      </p>
+</fieldset>
+  <br>
+  <input type="submit" value="Enviar">
+  <input type="reset" value="Reiniciar">
+  <br>
+  <p>
+    <a href="index.html" target="_self">Volver</a>
+  </p>
+</form>
+</body>
+</html>
